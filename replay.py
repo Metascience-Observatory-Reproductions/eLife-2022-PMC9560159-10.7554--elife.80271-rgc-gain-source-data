@@ -28,7 +28,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-NAME = "PMC9560159-rgc-gain-source-data"
+NAME = "eLife-2022-PMC9560159-10.7554--elife.80271-rgc-gain-source-data"
 
 # --- the generating recipe -----------------------------------------------------------------
 SEED = 90

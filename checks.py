@@ -11,7 +11,7 @@ import numpy as np
 from scipy import stats
 
 HERE = Path(__file__).resolve().parent
-NAME = "PMC9560159-rgc-gain-source-data"
+NAME = "eLife-2022-PMC9560159-10.7554--elife.80271-rgc-gain-source-data"
 
 with open(HERE / f"{NAME}.csv", encoding="utf-8", newline="") as f:
     rows = list(csv.DictReader(f))
