@@ -13,6 +13,10 @@
 Miranda L. Scalabrino, Mishek Thapa, Lindsey A. Chew, Esther Zhang, Jason Xu, Alapakkam P. Sampath, Jeannie Chen, Greg D. Field. "Robust cone-mediated signaling persists late into rod photoreceptor degeneration." *eLife* 2022; 11: e80271 (published 30 August 2022).
 [doi:10.7554/eLife.80271](https://doi.org/10.7554/eLife.80271) · [Europe PMC](https://europepmc.org/article/PMC/PMC9560159).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper records multielectrode-array responses of retinal ganglion cells (RGCs) in wild-type and *Cngb1* neo/neo mice. Figure 4 is titled "Response gain steadily decreases during rod death under mesopic conditions". Its legend says: "Distributions of contrast response function values at contrasts indicated by blue diamonds in (A) for WT and Cngb1 neo/neo 1- to 5-month retinas", and "Source files for (B–E) are available in Figure 4—source data 1". The source-data legend reads "Contains values for distributions in panels B, C, D and E."
@@ -171,7 +175,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding statement). "The funders had no role in study design, data collection and interpretation, or the decision to submit the work for publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
