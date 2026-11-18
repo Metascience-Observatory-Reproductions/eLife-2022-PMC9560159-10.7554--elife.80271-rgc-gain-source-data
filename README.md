@@ -31,12 +31,15 @@ The `spkr` column is reproduced exactly, all **4,672 of 4,672 values**, by one R
 
 ```r
 set.seed(90)
-z <- rnorm(4672)                       # one stream, drawn in file order
-# per age group, in file order (rows 2-1429, 1430-2177, ...):
-spkr <- round(level[age] + scale[age] * z, 9)
-# level = 1.25, 1.17, 1.03, 0.95, 0.89, 0.81            (age 0..5)
-# scale = 0.1149989576611, 0.09160869583376, 0.09158308854685,
-#         0.0785696324139, 0.1039380739184, 0.08916710533815
+# rows per age group (age 0 = wild type, then 1-5 months), in file order
+n     <- c(1428, 748, 631, 986, 568, 311)                                   # rows 2-1429, 1430-2177, 2178-2808, 2809-3794, 3795-4362, 4363-4673
+level <- c(1.25, 1.17, 1.03, 0.95, 0.89, 0.81)                              # two-decimal level of each age group
+scale <- c(0.1149989576611, 0.09160869583376, 0.09158308854685,
+           0.0785696324139, 0.1039380739184, 0.08916710533815)              # fitted scale of each age group
+z <- rnorm(sum(n))                                                          # one stream of 4672 normals, drawn in file order
+age <- rep(0:5, times = n)                                                  # published column age
+spkr <- round(rep(level, times = n) + rep(scale, times = n) * z, 9)         # published column spkr, printed to 9 decimals
+print(data.frame(spkr = spkr, age = age), digits = 9)
 ```
 
 - **Stream positions.** The six age groups are consecutive blocks of one stream: draws 0-1427, 1428-2175, 2176-2806, 2807-3792, 3793-4360 and 4361-4671, in the file's row order.
