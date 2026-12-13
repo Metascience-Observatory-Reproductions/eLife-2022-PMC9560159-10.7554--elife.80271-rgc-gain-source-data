@@ -177,4 +177,4 @@ Rscript replay.R
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
-**Funding stated** (Funding statement). "The funders had no role in study design, data collection and interpretation, or the decision to submit the work for publication."
+**Funding stated** (Acknowledgements; the Funding table lists National Eye Institute EY027193 and EY5722). "We thank our funding sources: National Institute of Health (NIH) R01 EY027193-01 (GDF, APS, and JC), NIH NEI core grant EY5722, Holland Trice Foundation, Whitehead Foundation, and Research to Prevent Blindness unrestricted grant to Duke University."
